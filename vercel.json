@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    { "source": "/mcp", "destination": "/api/server" },
+    { "source": "/sse", "destination": "/api/server" },
+    { "source": "/sse/message", "destination": "/api/server" }
+  ],
+  "functions": {
+    "api/server.ts": {
+      "maxDuration": 60
+    }
+  }
+}
