@@ -8,7 +8,7 @@ const GITHUB_REPO = process.env.GITHUB_REPO || "zeroact-memory";
 const GITHUB_TOKEN = process.env.GITHUB_TOKEN;
 
 // プロジェクト一覧 (固定)
-const KNOWN_PROJECTS = ["daikome", "exally", "imanari-ai"] as const;
+const KNOWN_PROJECTS = ["daikome", "exally", "imabari-ai"] as const;
 type Project = (typeof KNOWN_PROJECTS)[number];
 
 const ProjectSchema = z.enum(KNOWN_PROJECTS);

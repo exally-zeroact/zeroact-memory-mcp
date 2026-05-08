@@ -16,7 +16,7 @@ Vercel Functions で稼働 / Streamable HTTP transport (Claude.ai / Cursor 等�
 | `read_rules`      | `project`                           | `projects/{project}/rules.md` 読取り  |
 | `update_memory`   | `project`, `content`, `message?`   | `memory.md` を全文置換 (commit/push) |
 
-`project` は `daikome` / `exally` / `imanari-ai` のいずれか。
+`project` は `daikome` / `exally` / `imabari-ai` のいずれか。
 
 ## デプロイ手順
 
